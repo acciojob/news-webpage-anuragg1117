@@ -1,1 +1,74 @@
 /*  your css code here. If applicable */
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f3f3f3;
+    }
+
+    /* Header styling */
+    .header {
+      background-color: #062e37;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Container for sections */
+    .container {
+      display: flex;
+      justify-content: space-around;
+      margin: 20px;
+    }
+
+    /* Latest news section */
+    .latest-news-section {
+      background-color: white;
+      padding: 20px;
+      width: 20%;
+      border-radius: 10px;
+    }
+
+    .latest-news-section h3 {
+      margin-bottom: 10px;
+    }
+
+    .latest-news-section ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    /* Main article section */
+    .main-article {
+      background-color: white;
+      padding: 20px;
+      width: 50%;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .main-article h2 {
+      margin-bottom: 15px;
+    }
+
+    .main-article p {
+      text-align: justify;
+    }
+
+    /* Pictorial news section */
+    .pictorial-news-section {
+      background-color: white;
+      padding: 20px;
+      width: 20%;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .pictorial-news-section h3 {
+      margin-bottom: 15px;
+    }
+
+    .pictorial-news-section img {
+      width: 100%;
+      margin-bottom: 15px;
+      border-radius: 5px;
+    }
